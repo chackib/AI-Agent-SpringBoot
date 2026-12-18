@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: AI-Agent
+  ai:
+    openai:
+      base-url: https://integrate.api.nvidia.com/v1
+      api-key: ${NVIDIA_API_KEY}
+      chat:
+        model: ${NVIDIA_MODEL:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning}
