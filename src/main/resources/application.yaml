@@ -1,4 +1,7 @@
 spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_URI}
   application:
     name: AI-Agent
   ai:
