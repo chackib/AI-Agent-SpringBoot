@@ -18,7 +18,10 @@ public class AgentController {
 
     @PostMapping("/chat")
     public ChatResponse chat(@Valid @RequestBody ChatRequest request) {
-        String reply = agentService.chat(request.message().trim());
+        String reply = agentService.chat(
+            request.message().trim(),
+            request.conversationId().trim()
+        );
         return new ChatResponse(reply);
     }
 

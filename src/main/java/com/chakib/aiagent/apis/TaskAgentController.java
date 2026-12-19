@@ -23,7 +23,8 @@ public class TaskAgentController {
         @Valid @RequestBody ChatRequest request
     ) {
         String reply = taskAgentService.run(
-            request.message().trim()
+            request.message().trim(),
+            request.conversationId().trim()
         );
 
         return new ChatResponse(reply);
